@@ -1,8 +1,6 @@
 # フォルダ連番コピーツール
-
-![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)
+VSCODEで実行
+ｘｘ＞py main.py
 
 **フォルダを連番付きで一括複製する業務効率化ツール**
 
@@ -106,7 +104,7 @@ cd folder-copy-tool
 cd C:\Users\yukik\desktop\20250322Pythonpra
 
 # プログラム実行
-py .\foldercopy.py
+py .\main.py
 ```
 
 #### Windows（PowerShell）
